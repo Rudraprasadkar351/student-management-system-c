@@ -1,0 +1,24 @@
+# =========================
+# Compiled / Executable files
+# =========================
+*.exe
+student_management
+student_management_complete
+
+# =========================
+# Log files
+# =========================
+*.log
+system
+system.*
+
+# =========================
+# Editor / IDE files
+# =========================
+.vscode/
+
+# =========================
+# OS generated files
+# =========================
+.DS_Store
+Thumbs.db
